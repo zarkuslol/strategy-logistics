@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  sender_name: MyString
+  recipient_name: MyString
+  origin_cep: MyString
+  destination_cep: MyString
+  weight_kg: 9.99
+  modality: MyString
+  price_cents: 1
+
+two:
+  sender_name: MyString
+  recipient_name: MyString
+  origin_cep: MyString
+  destination_cep: MyString
+  weight_kg: 9.99
+  modality: MyString
+  price_cents: 1
